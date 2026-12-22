@@ -96,8 +96,9 @@
   .tour-bar .count { color: var(--dim); font: 400 13px/1 var(--mono); margin-right: 8px; }
   footer { display: flex; align-items: center; flex-wrap: wrap; column-gap: 18px; border-top: 1px solid var(--line); color: var(--dim); font-size: 14.5px; padding: 0 20px; }
   footer button { min-height: 36px; background: none; border: 0; color: var(--text); font: inherit; cursor: pointer; }
-  footer button, dialog a { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
-  footer button:hover, dialog a:hover { color: var(--accent); }
+  footer a { display: inline-flex; align-items: center; min-height: 36px; color: var(--text); }
+  footer button, footer a, dialog a { text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
+  footer button:hover, footer a:hover, dialog a:hover { color: var(--accent); }
   dialog { margin: auto; width: min(640px, 100% - 24px); max-height: calc(100% - 24px); overflow-y: auto; background: var(--panel); color: var(--text);
            border: 1px solid var(--line-strong); border-radius: 3px; padding: 28px 32px; font-size: 17px; line-height: 1.5; }
   dialog::backdrop { background: rgb(9 16 28 / 0.8); }
@@ -125,7 +126,8 @@
     .tour-bar { left: 50%; width: calc(100% - 20px); max-width: none; flex-wrap: wrap; justify-content: flex-end; gap: 8px; bottom: 10px; padding: 12px 14px; }
     .tour-bar .txt { flex: 1 0 100%; }
     footer { font-size: 14px; padding: 0 12px; }
-    footer button { min-height: 44px; }
+    footer button, footer a { min-height: 44px; }
+    footer .wide { display: none; }
     dialog { padding: 20px; }
   }
   @media (max-width: 360px) { header { column-gap: 6px; } header h1 { font-size: 14px; } .headbtn { padding: 0 7px; } }
@@ -153,7 +155,7 @@
 <div id="status" class="sr-only" role="status"></div>
 <footer>
   <button id="aboutBtn" onclick="document.getElementById('about').showModal()">About this project</button>
-  <span>Every simulation runs in this tab.</span>
+  <span><span class="wide">This is the web app. There are also eighteen notebooks and the Python code. </span><a href="https://github.com/parchamazad/complexity-lab">Full project on GitHub</a></span>
 </footer>
 <dialog id="about" aria-labelledby="aboutTitle" closedby="any">
   <h2 id="aboutTitle" tabindex="-1" autofocus>About this project</h2>
@@ -162,7 +164,7 @@
   <p>Made by a curious researcher, not a physicist or a mathematician, who wanted an easier way to understand complex systems. Built with the help of several AI models, with checked numbers, and shared for anyone with the same interest.</p>
   <h3>How it is checked</h3>
   <p>Eleven of the twelve simulations are run beside a separate Python version on the same inputs, and the results must match. The black hole's light paths are checked against an independent calculation. No specialist has reviewed it yet, so if you find a mistake, please write to <a href="mailto:contact@parchamazad.com">contact@parchamazad.com</a>.</p>
-  <p>The Python version, with eighteen notebooks that explain the science, is <a href="https://github.com/parchamazad/complexity-lab">complexity-lab</a>.</p>
+  <p>This web app is one part of the project. The rest is <a href="https://github.com/parchamazad/complexity-lab">on GitHub</a>: eighteen notebooks that explain the science, the Python code behind them, and the tests.</p>
   <h3>Using it</h3>
   <p>By <a href="https://parchamazad.com/">Mahdi Parcham Azad</a>. Free to use, share and adapt for learning, teaching, research and other noncommercial purposes, with credit. Selling it or bundling it into a paid product or service is not allowed. Terms: <a href="https://creativecommons.org/licenses/by-nc/4.0/">text and figures</a>, <a href="https://polyformproject.org/licenses/noncommercial/1.0.0">code</a>.</p>
   <form method="dialog"><button class="headbtn">Close</button></form>
