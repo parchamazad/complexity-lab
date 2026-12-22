@@ -80,5 +80,4 @@ Python ones on identical inputs. What has **not** been tried:
   network generator and its Physarum are checked against the Python ones on the
   same random numbers;
 - Python 3.13, or the notebooks on any version but 3.14 (the fast tests pass
-  on 3.11, 3.12 and 3.14);
-- the CI workflow.
+  on 3.11, 3.12 and 3.14).

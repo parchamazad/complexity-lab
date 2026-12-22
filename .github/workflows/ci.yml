@@ -12,6 +12,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false        # one failing version must not hide the others
       matrix:
         python-version: ["3.11", "3.12", "3.13", "3.14"]
     steps:

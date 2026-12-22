@@ -31,3 +31,5 @@ What rewriting the slime mould around Jones's (2010) rules found:
 - the joined network is not an efficient one, and Jones's own last step does not make it so. His Figure 20 tightens a network into a minimum spanning tree by removing agents at random to about 600 and then raising the food's weight; done here in that order on five seeds, the trail goes from 2.4 to 2.2 times the tree and stays there. Notebook 09 says so.
 
 What restyling the web app found: in about one vaccine network in eight (36 of 300), two people stood on the same spot and a person you had just vaccinated stayed hidden under the other. Whoever has a dose is now drawn last. On a phone, chart captions ran off the picture and hints covered axis labels; both now wrap and keep clear.
+
+What the first automatic run on GitHub found: plain `pytest`, the command this project tells people to use, stopped before running any test, because it could not import the `tools` folder. Every earlier run had used `python -m pytest`, which can. `pyproject.toml` now sets the path.
