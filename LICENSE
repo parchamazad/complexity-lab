@@ -1,0 +1,36 @@
+PolyForm Noncommercial License 1.0.0
+
+Required Notice: Copyright (c) 2026 Mahdi Parcham Azad
+
+The source code of complexity-lab is licensed under the PolyForm
+Noncommercial License 1.0.0. That covers:
+
+  - src/, tests/, tools/ and .github/;
+  - the program logic and styling of web/index.html (teaching text that its
+    script writes onto the page is covered by LICENSE-CONTENT);
+  - the code cells of the notebooks and dashboards;
+  - the launchers and the configuration files.
+
+The full terms are at this address, and they are the licence:
+
+  https://polyformproject.org/licenses/noncommercial/1.0.0
+
+In short (the full terms decide):
+
+  - You may use, study, change and share the code for any noncommercial
+    purpose, including personal study, teaching and research.
+  - You may not use it for a commercial purpose. That includes selling it
+    and bundling it into a paid product or service.
+  - If you pass on the code, pass on these terms or the address above, and
+    keep the "Required Notice" line.
+  - The code comes as is, with no warranty.
+
+For commercial use, ask Mahdi Parcham Azad for separate permission first.
+
+The teaching content (the notebooks' text, the web app's text and figures,
+the documentation, the poster and the pictures) is licensed separately under
+CC BY-NC 4.0; see LICENSE-CONTENT.
+
+The fonts embedded in web/index.html (Archivo, Newsreader and IBM Plex Mono)
+belong to their authors and stay under the SIL Open Font License 1.1:
+https://openfontlicense.org

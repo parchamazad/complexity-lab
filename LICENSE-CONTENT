@@ -1,0 +1,32 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Copyright (c) 2026 Mahdi Parcham Azad
+
+The teaching content of complexity-lab is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International License. That covers:
+
+  - the explanatory text of the notebooks and dashboards (their Markdown
+    cells), including that text where it is written out in
+    tools/make_notebooks.py;
+  - the explanatory text, labels and figures of web/index.html, including
+    those its script writes onto the page;
+  - README.md, QUICKSTART.md, GALLERY.md, HISTORY.md and the other
+    documentation;
+  - the poster (poster.html, poster.pdf);
+  - the figures, images and animations the project produces (outputs/, docs/).
+
+You may copy, redistribute, translate and adapt this content for
+noncommercial purposes, provided you give appropriate credit ("Mahdi Parcham
+Azad, complexity-lab"), link to the licence, and indicate if you made changes.
+You may not use it for commercial purposes, which the author reads as
+including selling it and bundling it into a paid product or service.
+
+Full licence text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Summary:           https://creativecommons.org/licenses/by-nc/4.0/
+
+For commercial use, ask Mahdi Parcham Azad for separate permission first.
+
+The Parcham Azad name and logo are not part of this licence.
+
+The source code is licensed separately under the PolyForm Noncommercial
+License 1.0.0; see LICENSE.

@@ -1,0 +1,6126 @@
+{
+ "levels": {
+  "sensor_angle": [
+   "22.5\u00b0",
+   "45\u00b0",
+   "67.5\u00b0"
+  ],
+  "rotation_angle": [
+   "22.5\u00b0",
+   "45\u00b0",
+   "67.5\u00b0"
+  ],
+  "sensor_dist": [
+   "5",
+   "9",
+   "15"
+  ],
+  "deposit": [
+   "2.5",
+   "5",
+   "10"
+  ],
+  "decay": [
+   "0.05",
+   "0.1",
+   "0.2"
+  ]
+ },
+ "times": [
+  1000,
+  3000,
+  6000
+ ],
+ "seeds": 5,
+ "book": {
+  "shape": [
+   200,
+   200
+  ],
+  "n_agents": 2000
+ },
+ "typical": {
+  "sensor_angle": "45\u00b0",
+  "rotation_angle": "45\u00b0",
+  "sensor_dist": "9",
+  "deposit": "5",
+  "decay": "0.1"
+ },
+ "results": {
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    8.57,
+    6.748,
+    6.545
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.02,
+    0.06,
+    0.14
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    7.327,
+    7.546,
+    7.622
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    0.81,
+    0.873,
+    0.771
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    8.64,
+    7.35,
+    6.483
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.08,
+    0.18,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    7.813,
+    7.369,
+    7.557
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    0.766,
+    0.865,
+    0.779
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    8.921,
+    6.999,
+    6.566
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.1,
+    0.06,
+    0.12
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    7.528,
+    7.594,
+    7.455
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    0.783,
+    0.894,
+    0.892
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.749,
+    3.988,
+    3.773
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.82,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    4,
+    5,
+    5
+   ],
+   "ratio": [
+    6.499,
+    5.216,
+    5.151
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.04,
+    2.257,
+    2.077
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.735,
+    4.348,
+    3.984
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.76,
+    0.92,
+    1.0
+   ],
+   "whole": [
+    2,
+    4,
+    5
+   ],
+   "ratio": [
+    6.094,
+    5.426,
+    5.241
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.657,
+    2.282,
+    2.004
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.93,
+    4.084,
+    3.923
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    1.0,
+    0.92
+   ],
+   "whole": [
+    4,
+    5,
+    4
+   ],
+   "ratio": [
+    6.006,
+    4.743,
+    4.742
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.125,
+    1.98,
+    2.072
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    4.238,
+    2.63,
+    2.205
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    4.863,
+    3.474,
+    3.854
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.274,
+    2.819,
+    3.106
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    4.112,
+    3.03,
+    2.616
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.84,
+    1.0,
+    0.92
+   ],
+   "whole": [
+    3,
+    5,
+    4
+   ],
+   "ratio": [
+    5.452,
+    3.381,
+    3.535
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.875,
+    3.274,
+    3.303
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    4.283,
+    3.48,
+    2.933
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.72,
+    0.92,
+    0.92
+   ],
+   "whole": [
+    3,
+    4,
+    4
+   ],
+   "ratio": [
+    5.614,
+    4.188,
+    3.853
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.252,
+    3.003,
+    3.259
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    7.545,
+    5.603,
+    4.959
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.08,
+    0.2,
+    0.38
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    6.694,
+    6.14,
+    5.759
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.232,
+    1.41,
+    1.271
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    7.607,
+    5.839,
+    5.228
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.14,
+    0.52,
+    0.66
+   ],
+   "whole": [
+    0,
+    1,
+    2
+   ],
+   "ratio": [
+    6.442,
+    5.561,
+    5.415
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.355,
+    1.305,
+    1.428
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    7.257,
+    5.634,
+    5.266
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.28,
+    0.46,
+    0.5
+   ],
+   "whole": [
+    0,
+    0,
+    1
+   ],
+   "ratio": [
+    6.493,
+    6.031,
+    5.52
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.354,
+    1.316,
+    1.475
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.382,
+    3.617,
+    3.81
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    0.92
+   ],
+   "whole": [
+    5,
+    5,
+    4
+   ],
+   "ratio": [
+    5.266,
+    4.296,
+    3.746
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.14,
+    1.898,
+    1.689
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.166,
+    4.182,
+    3.594
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    4,
+    5,
+    5
+   ],
+   "ratio": [
+    5.674,
+    4.094,
+    3.883
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.064,
+    2.253,
+    2.132
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.193,
+    3.781,
+    3.484
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    0.78
+   ],
+   "whole": [
+    5,
+    5,
+    3
+   ],
+   "ratio": [
+    5.113,
+    3.822,
+    3.933
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.178,
+    2.046,
+    1.835
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    4.01,
+    2.559,
+    2.429
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    4,
+    5,
+    5
+   ],
+   "ratio": [
+    4.085,
+    3.018,
+    3.04
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.597,
+    2.669,
+    2.392
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    3.981,
+    2.819,
+    2.356
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    0.92,
+    0.92
+   ],
+   "whole": [
+    5,
+    4,
+    4
+   ],
+   "ratio": [
+    4.503,
+    3.431,
+    2.806
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.437,
+    2.229,
+    2.249
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    3.813,
+    2.875,
+    2.58
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.86,
+    0.78,
+    0.92
+   ],
+   "whole": [
+    4,
+    3,
+    4
+   ],
+   "ratio": [
+    4.347,
+    2.985,
+    2.57
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.48,
+    2.456,
+    2.285
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.268,
+    4.131,
+    3.837
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.4,
+    0.92,
+    0.86
+   ],
+   "whole": [
+    1,
+    4,
+    4
+   ],
+   "ratio": [
+    6.031,
+    4.947,
+    4.42
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.65,
+    1.717,
+    1.561
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.395,
+    4.501,
+    3.774
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.46,
+    1.0,
+    0.92
+   ],
+   "whole": [
+    1,
+    5,
+    4
+   ],
+   "ratio": [
+    5.87,
+    4.77,
+    4.23
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.807,
+    1.691,
+    1.704
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.17,
+    4.147,
+    3.651
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.48,
+    0.86,
+    1.0
+   ],
+   "whole": [
+    1,
+    4,
+    5
+   ],
+   "ratio": [
+    5.99,
+    5.073,
+    4.652
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.836,
+    1.673,
+    1.613
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    4,
+    5,
+    5
+   ],
+   "ratio": [
+    4.534,
+    3.66,
+    3.2
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.72,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    2,
+    5,
+    5
+   ],
+   "ratio": [
+    5.085,
+    3.566,
+    3.012
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.358,
+    1.961,
+    1.809
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    4.606,
+    3.37,
+    3.077
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.76,
+    0.92,
+    0.92
+   ],
+   "whole": [
+    2,
+    4,
+    4
+   ],
+   "ratio": [
+    5.282,
+    3.559,
+    3.487
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.622,
+    2.247,
+    2.025
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    4.474,
+    3.378,
+    3.094
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.7,
+    0.8,
+    1.0
+   ],
+   "whole": [
+    2,
+    3,
+    5
+   ],
+   "ratio": [
+    5.051,
+    3.57,
+    3.218
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.325,
+    2.17,
+    2.138
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    3.633,
+    2.364,
+    2.278
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.84,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    3,
+    5,
+    5
+   ],
+   "ratio": [
+    4.725,
+    2.818,
+    2.738
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.645,
+    2.435,
+    2.548
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    4,
+    5,
+    5
+   ],
+   "ratio": [
+    3.623,
+    2.753,
+    1.996
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.7,
+    0.86,
+    1.0
+   ],
+   "whole": [
+    2,
+    4,
+    5
+   ],
+   "ratio": [
+    4.107,
+    3.214,
+    2.728
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.506,
+    2.343,
+    2.122
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.5,
+    0.84,
+    0.92
+   ],
+   "whole": [
+    1,
+    3,
+    4
+   ],
+   "ratio": [
+    3.565,
+    2.367,
+    1.916
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.32,
+    0.52,
+    0.64
+   ],
+   "whole": [
+    0,
+    1,
+    2
+   ],
+   "ratio": [
+    4.031,
+    3.203,
+    2.657
+   ]
+  },
+  "sensor_angle=22.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "22.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.549,
+    2.628,
+    2.379
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    8.714,
+    6.969,
+    6.008
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.02,
+    0.06,
+    0.06
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    7.122,
+    7.164,
+    6.743
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    0.848,
+    0.83,
+    0.919
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    8.584,
+    6.73,
+    5.725
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.04,
+    0.04,
+    0.1
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    7.527,
+    7.212,
+    7.084
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    0.813,
+    0.824,
+    0.956
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    8.36,
+    6.837,
+    5.912
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.02,
+    0.1,
+    0.1
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    7.704,
+    7.431,
+    7.154
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    0.896,
+    0.842,
+    0.943
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    7.282,
+    5.203,
+    4.311
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.1,
+    0.76,
+    0.62
+   ],
+   "whole": [
+    0,
+    3,
+    2
+   ],
+   "ratio": [
+    7.237,
+    6.187,
+    5.834
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.553,
+    1.779,
+    1.86
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    7.303,
+    4.939,
+    4.318
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.5,
+    0.84,
+    0.84
+   ],
+   "whole": [
+    1,
+    3,
+    3
+   ],
+   "ratio": [
+    6.72,
+    5.806,
+    5.925
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.48,
+    1.636,
+    1.57
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    7.24,
+    4.973,
+    4.09
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.3,
+    0.6,
+    0.72
+   ],
+   "whole": [
+    0,
+    1,
+    2
+   ],
+   "ratio": [
+    7.397,
+    6.299,
+    6.081
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.571,
+    1.753,
+    1.811
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.496,
+    3.261,
+    2.658
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.84,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    3,
+    5,
+    5
+   ],
+   "ratio": [
+    6.215,
+    4.362,
+    3.999
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.246,
+    3.237,
+    2.949
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.144,
+    3.193,
+    2.856
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.26,
+    0.92,
+    1.0
+   ],
+   "whole": [
+    0,
+    4,
+    5
+   ],
+   "ratio": [
+    6.236,
+    4.563,
+    3.287
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.31,
+    3.284,
+    3.005
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    4,
+    5,
+    5
+   ],
+   "ratio": [
+    5.149,
+    3.254,
+    2.699
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.64,
+    0.76,
+    0.92
+   ],
+   "whole": [
+    2,
+    2,
+    4
+   ],
+   "ratio": [
+    6.782,
+    4.495,
+    3.81
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.158,
+    2.915,
+    2.681
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    6.717,
+    5.12,
+    3.998
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.28,
+    0.68,
+    0.92
+   ],
+   "whole": [
+    0,
+    2,
+    4
+   ],
+   "ratio": [
+    6.452,
+    5.224,
+    4.401
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.426,
+    1.449,
+    1.173
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    6.769,
+    5.047,
+    4.021
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.3,
+    0.84,
+    0.64
+   ],
+   "whole": [
+    0,
+    3,
+    1
+   ],
+   "ratio": [
+    6.356,
+    5.302,
+    4.518
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.42,
+    1.293,
+    1.123
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    7.014,
+    5.062,
+    4.307
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.52,
+    0.84,
+    0.84
+   ],
+   "whole": [
+    0,
+    3,
+    3
+   ],
+   "ratio": [
+    6.362,
+    5.147,
+    4.139
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.314,
+    1.333,
+    1.062
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.493,
+    4.005,
+    3.024
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    0.86
+   ],
+   "whole": [
+    5,
+    5,
+    4
+   ],
+   "ratio": [
+    5.392,
+    3.541,
+    2.904
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.38,
+    1.92,
+    1.463
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.276,
+    3.704,
+    2.824
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.36,
+    3.262,
+    2.801
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.413,
+    1.97,
+    1.248
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.409,
+    3.513,
+    2.741
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.149,
+    3.508,
+    2.957
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.369,
+    2.15,
+    1.611
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    3.8,
+    2.533,
+    2.292
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    4,
+    5,
+    5
+   ],
+   "ratio": [
+    4.35,
+    2.68,
+    2.39
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    3.105,
+    2.697,
+    2.249
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    3.908,
+    2.56,
+    2.266
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.76,
+    0.92,
+    1.0
+   ],
+   "whole": [
+    2,
+    4,
+    5
+   ],
+   "ratio": [
+    4.248,
+    2.734,
+    2.317
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.868,
+    2.739,
+    2.119
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    3.7,
+    2.647,
+    2.098
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.38,
+    0.58,
+    0.52
+   ],
+   "whole": [
+    0,
+    1,
+    1
+   ],
+   "ratio": [
+    4.171,
+    2.569,
+    2.317
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.695,
+    2.54,
+    2.006
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    6.049,
+    4.129,
+    3.483
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.26,
+    0.4,
+    0.1
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    5.537,
+    3.752,
+    3.046
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.133,
+    0.85,
+    0.489
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.908,
+    4.082,
+    3.579
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.26,
+    0.24,
+    0.18
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    5.6,
+    4.26,
+    2.973
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.24,
+    0.788,
+    0.497
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    0.92,
+    1.0
+   ],
+   "whole": [
+    4,
+    4,
+    5
+   ],
+   "ratio": [
+    5.58,
+    4.062,
+    3.336
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.52,
+    0.3,
+    0.2
+   ],
+   "whole": [
+    2,
+    1,
+    0
+   ],
+   "ratio": [
+    5.549,
+    4.088,
+    3.172
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.09,
+    0.616,
+    0.386
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.125,
+    3.287,
+    2.924
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    0.92,
+    0.4
+   ],
+   "whole": [
+    5,
+    4,
+    0
+   ],
+   "ratio": [
+    4.965,
+    3.399,
+    2.721
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.129,
+    1.386,
+    0.761
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    4.504,
+    3.688,
+    3.101
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    0.6,
+    0.36
+   ],
+   "whole": [
+    5,
+    2,
+    1
+   ],
+   "ratio": [
+    4.933,
+    3.392,
+    2.599
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.127,
+    1.375,
+    0.59
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    4.924,
+    3.366,
+    2.877
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    0.88,
+    0.46
+   ],
+   "whole": [
+    4,
+    4,
+    1
+   ],
+   "ratio": [
+    5.134,
+    3.694,
+    2.756
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.076,
+    1.327,
+    0.497
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    0.92,
+    0.92
+   ],
+   "whole": [
+    5,
+    4,
+    4
+   ],
+   "ratio": [
+    3.751,
+    2.657,
+    1.96
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.8,
+    0.84,
+    0.76
+   ],
+   "whole": [
+    3,
+    3,
+    2
+   ],
+   "ratio": [
+    4.204,
+    2.814,
+    2.352
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.896,
+    2.046,
+    2.126
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    3.819,
+    2.693,
+    2.41
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.78,
+    1.0,
+    0.84
+   ],
+   "whole": [
+    3,
+    5,
+    4
+   ],
+   "ratio": [
+    4.408,
+    2.849,
+    2.344
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.807,
+    2.023,
+    1.039
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    0.86,
+    0.92
+   ],
+   "whole": [
+    5,
+    4,
+    4
+   ],
+   "ratio": [
+    3.975,
+    2.695,
+    1.99
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.64,
+    0.48,
+    0.36
+   ],
+   "whole": [
+    2,
+    0,
+    0
+   ],
+   "ratio": [
+    4.254,
+    2.725,
+    2.428
+   ]
+  },
+  "sensor_angle=45\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "45\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.51,
+    1.903,
+    1.082
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.2,
+    0.06,
+    0.14
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    5.551,
+    3.382,
+    3.206
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.02,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    5.396,
+    4.961,
+    4.778
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    0.9,
+    0.906,
+    0.793
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.18,
+    0.06,
+    0.08
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    5.12,
+    3.715,
+    3.109
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.02
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    5.295,
+    4.971,
+    5.179
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    0.794,
+    0.854,
+    0.886
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.34,
+    0.28,
+    0.24
+   ],
+   "whole": [
+    1,
+    1,
+    0
+   ],
+   "ratio": [
+    5.493,
+    3.899,
+    3.171
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.02,
+    0.06,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    5.227,
+    5.126,
+    5.347
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=5_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    0.785,
+    0.789,
+    0.739
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.62,
+    0.64,
+    0.62
+   ],
+   "whole": [
+    1,
+    2,
+    1
+   ],
+   "ratio": [
+    5.342,
+    4.186,
+    3.662
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.02,
+    0.18,
+    0.18
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    5.864,
+    5.553,
+    5.423
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.316,
+    1.75,
+    1.63
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.68,
+    0.84,
+    0.86
+   ],
+   "whole": [
+    1,
+    3,
+    4
+   ],
+   "ratio": [
+    5.521,
+    4.047,
+    3.658
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.08,
+    0.16,
+    0.16
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    5.672,
+    5.454,
+    5.312
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.361,
+    1.574,
+    1.686
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.6,
+    0.68,
+    0.56
+   ],
+   "whole": [
+    0,
+    1,
+    1
+   ],
+   "ratio": [
+    5.462,
+    3.801,
+    3.378
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.02,
+    0.14,
+    0.28
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    5.952,
+    5.587,
+    5.395
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=9_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.149,
+    1.355,
+    1.503
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    0.92,
+    1.0
+   ],
+   "whole": [
+    4,
+    4,
+    5
+   ],
+   "ratio": [
+    6.253,
+    4.442,
+    3.177
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.18,
+    0.58
+   ],
+   "whole": [
+    0,
+    0,
+    1
+   ],
+   "ratio": [
+    6.862,
+    5.693,
+    4.75
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.592,
+    2.143,
+    2.658
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    4,
+    5,
+    5
+   ],
+   "ratio": [
+    5.838,
+    4.48,
+    3.554
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.04,
+    0.2,
+    0.48
+   ],
+   "whole": [
+    0,
+    0,
+    1
+   ],
+   "ratio": [
+    7.3,
+    5.477,
+    4.806
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.503,
+    2.015,
+    2.319
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    0.68,
+    0.92
+   ],
+   "whole": [
+    4,
+    1,
+    4
+   ],
+   "ratio": [
+    5.842,
+    4.219,
+    3.412
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.02,
+    0.04,
+    0.38
+   ],
+   "whole": [
+    0,
+    0,
+    1
+   ],
+   "ratio": [
+    6.439,
+    5.524,
+    4.557
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=22.5\u00b0_sensor_dist=15_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "22.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.419,
+    2.168,
+    2.15
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.5,
+    0.62,
+    0.66
+   ],
+   "whole": [
+    1,
+    2,
+    2
+   ],
+   "ratio": [
+    4.743,
+    3.604,
+    3.307
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.2,
+    0.42,
+    0.92
+   ],
+   "whole": [
+    0,
+    1,
+    4
+   ],
+   "ratio": [
+    5.849,
+    4.867,
+    4.541
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.467,
+    1.617,
+    1.61
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.48,
+    0.32,
+    0.42
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    4.731,
+    3.685,
+    3.21
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.1,
+    0.6,
+    1.0
+   ],
+   "whole": [
+    0,
+    2,
+    5
+   ],
+   "ratio": [
+    5.643,
+    4.687,
+    4.497
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.617,
+    1.595,
+    1.599
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.64,
+    0.78,
+    0.86
+   ],
+   "whole": [
+    2,
+    3,
+    4
+   ],
+   "ratio": [
+    5.297,
+    3.901,
+    3.3
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.22,
+    0.68,
+    0.84
+   ],
+   "whole": [
+    0,
+    2,
+    3
+   ],
+   "ratio": [
+    5.878,
+    4.703,
+    4.368
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=5_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.485,
+    1.577,
+    1.695
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.131,
+    3.599,
+    2.915
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.52,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    1,
+    5,
+    5
+   ],
+   "ratio": [
+    5.43,
+    4.375,
+    3.194
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.2,
+    2.428,
+    2.104
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    0.92,
+    0.92
+   ],
+   "whole": [
+    4,
+    4,
+    4
+   ],
+   "ratio": [
+    4.756,
+    3.56,
+    3.001
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.68,
+    0.92,
+    1.0
+   ],
+   "whole": [
+    1,
+    4,
+    5
+   ],
+   "ratio": [
+    5.749,
+    4.079,
+    3.311
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.079,
+    2.008,
+    2.29
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.1,
+    3.754,
+    3.116
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.7,
+    1.0,
+    0.92
+   ],
+   "whole": [
+    2,
+    5,
+    4
+   ],
+   "ratio": [
+    5.402,
+    4.092,
+    3.261
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=9_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.255,
+    2.276,
+    2.159
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    4,
+    5,
+    5
+   ],
+   "ratio": [
+    4.234,
+    3.07,
+    2.384
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    0.92,
+    1.0
+   ],
+   "whole": [
+    4,
+    4,
+    5
+   ],
+   "ratio": [
+    5.432,
+    3.459,
+    2.924
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.759,
+    2.984,
+    2.166
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    1.0,
+    0.92
+   ],
+   "whole": [
+    4,
+    5,
+    4
+   ],
+   "ratio": [
+    4.666,
+    2.856,
+    2.299
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.68,
+    0.64,
+    0.7
+   ],
+   "whole": [
+    3,
+    2,
+    2
+   ],
+   "ratio": [
+    5.499,
+    3.256,
+    2.835
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.582,
+    2.789,
+    2.436
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.84,
+    0.84,
+    0.56
+   ],
+   "whole": [
+    3,
+    3,
+    1
+   ],
+   "ratio": [
+    4.744,
+    3.081,
+    2.414
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.22,
+    0.7,
+    0.28
+   ],
+   "whole": [
+    0,
+    2,
+    0
+   ],
+   "ratio": [
+    5.567,
+    3.357,
+    2.677
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=45\u00b0_sensor_dist=15_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "45\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.346,
+    2.895,
+    2.376
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    5.065,
+    4.025,
+    3.097
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.58,
+    0.38,
+    0.06
+   ],
+   "whole": [
+    2,
+    0,
+    0
+   ],
+   "ratio": [
+    5.481,
+    3.767,
+    2.875
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.308,
+    0.98,
+    0.62
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.52,
+    0.58,
+    0.58
+   ],
+   "whole": [
+    1,
+    1,
+    1
+   ],
+   "ratio": [
+    4.752,
+    3.47,
+    2.933
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.52,
+    0.56,
+    0.16
+   ],
+   "whole": [
+    1,
+    2,
+    0
+   ],
+   "ratio": [
+    5.568,
+    4.352,
+    3.001
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.324,
+    0.929,
+    0.531
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.86,
+    0.86,
+    0.86
+   ],
+   "whole": [
+    4,
+    4,
+    4
+   ],
+   "ratio": [
+    4.837,
+    3.7,
+    2.687
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.54,
+    0.32,
+    0.04
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    5.349,
+    3.927,
+    2.883
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=5_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "5",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    1.406,
+    0.937,
+    0.607
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    3.939,
+    2.521,
+    2.114
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.8,
+    1.0,
+    0.78
+   ],
+   "whole": [
+    3,
+    5,
+    3
+   ],
+   "ratio": [
+    4.966,
+    3.354,
+    2.845
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.444,
+    1.446,
+    0.734
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    4.719,
+    2.827,
+    2.433
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.7,
+    0.78,
+    0.32
+   ],
+   "whole": [
+    2,
+    3,
+    0
+   ],
+   "ratio": [
+    5.377,
+    3.288,
+    2.617
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.356,
+    1.399,
+    0.987
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    4.287,
+    2.896,
+    2.35
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.5,
+    0.56,
+    0.44
+   ],
+   "whole": [
+    0,
+    2,
+    1
+   ],
+   "ratio": [
+    5.097,
+    3.06,
+    2.676
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=9_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "9",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.218,
+    1.6,
+    0.971
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "whole": [
+    5,
+    5,
+    5
+   ],
+   "ratio": [
+    3.775,
+    2.342,
+    1.844
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.68,
+    0.54,
+    0.84
+   ],
+   "whole": [
+    1,
+    1,
+    3
+   ],
+   "ratio": [
+    4.829,
+    2.784,
+    2.666
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=2.5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "2.5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.679,
+    2.233,
+    1.156
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=5_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.92,
+    0.92,
+    1.0
+   ],
+   "whole": [
+    4,
+    4,
+    5
+   ],
+   "ratio": [
+    3.597,
+    2.546,
+    2.075
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=5_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.58,
+    0.46,
+    0.36
+   ],
+   "whole": [
+    1,
+    1,
+    0
+   ],
+   "ratio": [
+    4.608,
+    3.01,
+    2.608
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=5_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "5",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.462,
+    1.704,
+    1.171
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=10_decay=0.05": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.05"
+   },
+   "seeds": 5,
+   "linked": [
+    0.62,
+    0.58,
+    0.6
+   ],
+   "whole": [
+    1,
+    1,
+    2
+   ],
+   "ratio": [
+    3.942,
+    2.552,
+    2.009
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=10_decay=0.1": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.1"
+   },
+   "seeds": 5,
+   "linked": [
+    0.22,
+    0.44,
+    0.56
+   ],
+   "whole": [
+    0,
+    0,
+    1
+   ],
+   "ratio": [
+    4.49,
+    3.114,
+    2.526
+   ]
+  },
+  "sensor_angle=67.5\u00b0_rotation_angle=67.5\u00b0_sensor_dist=15_deposit=10_decay=0.2": {
+   "levels": {
+    "sensor_angle": "67.5\u00b0",
+    "rotation_angle": "67.5\u00b0",
+    "sensor_dist": "15",
+    "deposit": "10",
+    "decay": "0.2"
+   },
+   "seeds": 5,
+   "linked": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "whole": [
+    0,
+    0,
+    0
+   ],
+   "ratio": [
+    2.656,
+    2.003,
+    1.446
+   ]
+  }
+ }
+}

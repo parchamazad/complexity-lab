@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "complexity-lab"
+version = "0.1.0"
+description = "Interactive visualizations of complexity science: cellular automata, chaos & fractals, agent-based models, and networks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "PolyForm-Noncommercial-1.0.0"
+authors = [{ name = "Mahdi Parcham Azad" }]
+dependencies = [
+    "numpy>=1.24",
+    "matplotlib>=3.7",
+    "pillow>=10.0",
+]
+
+[project.urls]
+Homepage = "https://parchamazad.com/complexity/"
+Source = "https://github.com/parchamazad/complexity-lab"
+
+[project.optional-dependencies]
+networks = ["networkx>=3.0"]
+dev = ["pytest>=7.0", "jupyterlab>=4.0", "ipywidgets>=8.0", "ipympl>=0.9"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tooling
+.pytest_cache/
+
+# Generated artifacts: keep only the pictures GALLERY.md shows
+outputs/*
+!outputs/.gitkeep
+!outputs/*.gif
+!outputs/black_hole_80.png
+complexity-lab.bundle
