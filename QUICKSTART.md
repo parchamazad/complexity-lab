@@ -79,5 +79,5 @@ Python ones on identical inputs. What has **not** been tried:
 - the web app's black-hole shader against the Python one (it needs a GPU). Its
   network generator and its Physarum are checked against the Python ones on the
   same random numbers;
-- Python 3.13, or the notebooks on any version but 3.14 (the fast tests pass
-  on 3.11, 3.12 and 3.14).
+- the notebooks on any Python version but 3.14 (the fast tests pass on 3.11
+  to 3.14).

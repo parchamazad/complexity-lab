@@ -138,7 +138,7 @@ outputs/                   # generated pictures shown in GALLERY.md
 tools/                     # generators, the notebook runner and checker, web-app and dial cross-checks
 ```
 
-`.github/workflows/ci.yml` runs the fast tests on Python 3.11 to 3.14 at every push; the [Actions page](https://github.com/parchamazad/complexity-lab/actions) shows the latest result. Everything below was verified on one Linux machine with Python 3.14; the fast tests also pass there on 3.11 and 3.12, each from a fresh clone.
+`.github/workflows/ci.yml` runs the fast tests on Python 3.11 to 3.14 at every push; the [Actions page](https://github.com/parchamazad/complexity-lab/actions) shows the latest result. Everything below was verified on one Linux machine with Python 3.14; the fast tests also pass there on 3.11 and 3.12, each from a fresh clone, and passed on GitHub's machines on all four versions, 3.13 included, on 2026-12-22.
 
 ## What is verified, and what is not
 
@@ -163,7 +163,7 @@ Not verified:
 - the web app with an actual screen reader, its keyboard controls in any browser but Chrome, or painting with a finger on a real phone (Chrome's touch emulation only): the checks read the names and announcements the page sets, not what a screen reader says;
 - the playground toys on a screen other than one Linux machine's browser: they were driven by scripted mouse events, not by hand;
 - the Windows and macOS launchers in `QUICKSTART.md`;
-- Python 3.13, or the slow tests and the notebooks on any version but 3.14.
+- the slow tests and the notebooks on any Python version but 3.14.
 
 ## Using the library directly
 
