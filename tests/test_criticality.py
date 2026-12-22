@@ -222,7 +222,7 @@ class TestClusterExponent:
     def test_cluster_sizes_at_pc_follow_the_exact_exponent(self):
         """n(s) ~ s^-tau with tau = 187/91 at p_c.
 
-        Counted on a torus the estimate is 2.7 % low here (1.999) and depends
+        Counted on a torus the estimate is 2.9 % low here (1.995) and depends
         on the fitting window, so the tolerance is generous.
         """
         from complexity_lab.criticality import TAU_2D, critical_cluster_exponent
@@ -230,6 +230,20 @@ class TestClusterExponent:
         assert TAU_2D == pytest.approx(2.0549, abs=1e-4)
         tau = critical_cluster_exponent(100, 10, 600, trials=150, seed=10_000)
         assert tau == pytest.approx(TAU_2D, rel=0.08)
+
+    @pytest.mark.parametrize("L, s_lo, s_hi, trials", [(50, 8, 150, 60), (100, 10, 600, 60), (200, 12, 2500, 6)])
+    def test_every_cluster_in_the_window_is_counted(self, L, s_lo, s_hi, trials):
+        """Regression (2026-12-22). The first edge came out as 12.000000000000002, so every cluster
+        of 12 cells was left out. Where that happened depended on the processor's rounding."""
+        from complexity_lab.criticality import P_C, cluster_size_histogram
+        from complexity_lab.criticality.percolation import periodic_cluster_sizes
+
+        _, counts = cluster_size_histogram(L, s_lo, s_hi, trials, seed=10_000)
+        inside = 0
+        for k in range(trials):
+            sizes = np.asarray(periodic_cluster_sizes(np.random.default_rng(10_000 + k).random((L, L)) < P_C))
+            inside += int(((sizes >= s_lo) & (sizes <= s_hi)).sum())
+        assert counts.sum() == inside
 
     def test_bad_window_raises(self):
         from complexity_lab.criticality import critical_cluster_exponent

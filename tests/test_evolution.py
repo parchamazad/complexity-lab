@@ -82,6 +82,16 @@ class TestNKLandscape:
 
 
 class TestGeneticAlgorithm:
+    def test_ties_for_the_elite_do_not_depend_on_the_processor(self):
+        """Regression (2026-12-22). numpy's default sort leaves equal scores in an order that differs
+        between processors, so the same seed bred different populations. Ties go to the later genome."""
+        for pop_size in (30, 100, 600):
+            ga = GeneticAlgorithm(12, lambda pop: pop[:, 0].astype(float), pop_size=pop_size, elitism=8, seed=0)
+            before = ga.pop.copy()
+            ga.step()
+            latest = np.flatnonzero(before[:, 0])[::-1][:8]          # the eight last of the many best
+            assert np.array_equal(ga.pop[:8], before[latest])
+
     def test_elitism_makes_best_monotone(self):
         ga = GeneticAlgorithm(20, lambda pop: pop.sum(axis=1) ** 1.5,
                               pop_size=40, elitism=2, seed=0)

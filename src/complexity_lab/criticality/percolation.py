@@ -17,6 +17,8 @@ from __future__ import annotations
 
 import numpy as np
 
+from complexity_lab.utils import log_spaced
+
 P_C = 0.5927462          # site percolation threshold, square lattice
 TAU_2D = 187.0 / 91.0    # exact cluster-size exponent n(s) ~ s^-tau at p_c
 
@@ -186,7 +188,7 @@ def cluster_size_histogram(
         rng = np.random.default_rng(None if seed is None else seed + k)
         grid = rng.random((L, L)) < p
         sizes.extend(int(s) for s in periodic_cluster_sizes(grid) if s_lo <= s <= s_hi)
-    edges = np.logspace(np.log10(s_lo), np.log10(s_hi), n_bins + 1)
+    edges = log_spaced(s_lo, s_hi, n_bins + 1)
     counts, _ = np.histogram(np.asarray(sizes, dtype=float), bins=edges)
     return np.sqrt(edges[:-1] * edges[1:]), counts
 
@@ -213,8 +215,8 @@ def critical_cluster_exponent(
     ``s_lo`` … ``s_hi`` is the fitting window, and it matters: tiny
     clusters obey non-universal corrections, and the largest critical
     cluster grows only like L^(91/48) ≈ L^1.9. With notebook 06's windows
-    the estimate lands within 4 % of the exact 187/91 at L = 50 to 400
-    (1.8 %, 1.4 % and 3.9 % low, 0.3 % high), with no steady trend in L:
+    the estimate lands within 3 % of the exact 187/91 at L = 50 to 400
+    (1.8 %, 1.6 % and 2.9 % low, 0.8 % high), with no steady trend in L:
     few clusters fill the tail, so it scatters by a few percent from one
     set of trials to the next. It is a demonstration, not a precision
     measurement.

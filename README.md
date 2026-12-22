@@ -34,7 +34,7 @@ No specialist in these fields has reviewed it yet. What has been checked, and wh
 | `07_criticality_percolation` | Criticality with and without a knob | Abelian sandpile, forest fire, site percolation | avalanche sizes (broad, not a straight line), the abelian-identity diamond, p_c switch-on |
 | `08_synchronization_games` | Rhythm & strategy | Kuramoto on networks, spatial Prisoner's Dilemma | coherence as a ramp, a frozen cross of defectors, survival curves for two starting states |
 | `09_natural_patterns` | How patterns form in nature | Physarum, ant trails, Gray-Scott Turing patterns, DLA | a slime mould in two models: a mesh of trails that the food pulls through the food sites, and tubes that close in on the short routes, a steady ant trail, isolated spots / parallel stripes / labyrinth / holes, fractal frost |
-| `10_chaos_gallery` | Two more chaotic systems | double pendulum, Newton fractal | energy drift of 5 × 10⁻⁸, twins separating at 10 s, basins of attraction |
+| `10_chaos_gallery` | Two more chaotic systems | double pendulum, Newton fractal | energy drift below 2 × 10⁻⁷, twins separating at 10 s, basins of attraction |
 | `11_playground` | Five interactive toys | hawk-hunted boids, Turing paint, critical sand garden, live black-hole camera, vaccine mini-game | simulations that respond to the mouse |
 | `12_economics_geopolitics` | Wealth, markets, arms races and opinions | asset-exchange wealth, minority game, Richardson arms race, Deffuant opinions + echo chambers | Lorenz curves, the efficiency curve, arms-race dials, polarization |
 | `13_tipping_cascades` | Sudden failure | fold bifurcation + early-warning signals, Motter–Lai cascades | variance/AR(1) rising before the tip, cascade size against spare capacity |
@@ -67,8 +67,8 @@ pip install -r requirements.txt   # or: pip install -e ".[dev]"
 
 ```bash
 jupyter lab            # open notebooks/ and start the tour
-pytest                 # 517 tests, about 6 minutes: every model, the numbers quoted above, and the web app against the library
-                        # (38 more wait for COMPLEXITY_LAB_SLOW=1 — 555 in all: they move every dial to its
+pytest                 # 522 tests, about 6 minutes: every model, the numbers quoted above, and the web app against the library
+                        # (39 more wait for COMPLEXITY_LAB_SLOW=1 — 561 in all: they move every dial to its
                         #  extremes and grow 195 slime-mould colonies for 6,000-12,000 steps, eight runs of the tube model and 600 grid failures)
 ```
 
@@ -144,11 +144,13 @@ tools/                     # generators, the notebook runner and checker, web-ap
 
 Verified on that machine:
 
-- `pytest`: 517 tests pass and 38 more are skipped unless `COMPLEXITY_LAB_SLOW=1` is set (those 38 then pass too: 555 in all), including exact checks against Onsager's magnetization, Feigenbaum's δ, the percolation exponent 187/91, Mercury's 43″ per century and a brute-force sum over a 4 × 4 Ising lattice;
+- `pytest`: 522 tests pass and 39 more are skipped unless `COMPLEXITY_LAB_SLOW=1` is set (those 39 then pass too: 561 in all), including exact checks against Onsager's magnetization, Feigenbaum's δ, the percolation exponent 187/91, Mercury's 43″ per century and a brute-force sum over a 4 × 4 Ising lattice;
 - all 18 notebooks execute from top to bottom with no failed cell (`tools/execute_notebooks.py`);
 - the interactive parts in a real JupyterLab session, driven through the browser: the 22 dials across 14 notebooks, each control moved to both ends, and the six canvas toys in `01` and `11`. Every figure the browser showed was compared pixel for pixel with the same callback run headlessly (`tools/dial_reference.py`); all matched. `tests/test_dials.py` keeps calling every callback at its extremes, and runs each toy cell on its own;
 - the web app's JavaScript models against the Python library (`tools/check_web_app.py`, `tests/test_web_app.py`): 31 comparisons on identical inputs, with the app's random numbers replayed where a model draws any. They cover life, ant, sandpile, Gray–Scott, arms race, wealth, bank, fire, the Barabási–Albert growth, Physarum (four variants), SIR, boids (also magnified 3×, as the tab draws them on a big canvas, and the tab's own spacing), and the arms race's verdict, which way a race goes, against `richardson_outlook`. Each Physarum trail map is compared cell for cell over 400 steps with 540 agents while the library replays the app's own random numbers: the tab's rules, the divide-and-die rule, and Jones's random removal on a torus;
 - the web app's controls in headless Chrome, with real key presses (`tools/web_page_checks.js`, `tests/test_web_accessibility.py`): every moving tab stops on pause and resumes, every tab opens while paused, reduced motion starts the page paused, the vaccine game can be played to its verdict from the keyboard alone, the arrow keys and Enter do what a click does on the painting tabs, pictures follow the window's size down to a phone's, a fast screen does not speed the models up, and a black hole that cannot be drawn says why.
+
+Some of the models are chaotic, the boids and the double pendulum among them. The last digit of a sine can differ between processors, and a chaotic run grows that into a different ending, so your copy can print slightly different numbers from the ones saved here. For those models the tests check ranges that hold over many seeds or slightly moved starts, not one run's digits.
 
 The errors found on the way, and how each was fixed, are listed in [HISTORY.md](HISTORY.md).
 

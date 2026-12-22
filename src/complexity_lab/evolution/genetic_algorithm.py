@@ -139,7 +139,10 @@ class GeneticAlgorithm:
     def step(self) -> tuple[float, float]:
         """One generation; returns (best fitness, mean fitness)."""
         scores = self._scores()
-        order = np.argsort(scores)[::-1]
+        # Stable, so that ties go to the later genome on every machine: numpy's default sort
+        # orders equal scores differently on different processors, and one seed then bred
+        # different populations.
+        order = np.argsort(scores, kind="stable")[::-1]
         best = float(scores[order[0]])
         self.history.append((best, float(scores.mean())))
 

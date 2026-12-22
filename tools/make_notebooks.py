@@ -1694,7 +1694,7 @@ viz.heatmap(ax, M_sch.T, thresholds, densities,
             ),
             (
                 "md",
-                """**Boids.** Order parameter across (separation × cohesion), 100 boids after 150 steps, one run per cell. No phase boundary shows here. Every cell reads between 0.36 and 0.96, scattered with no trend along either weight: the flock is partly aligned everywhere in this window, and with one run per cell the map cannot tell a weak trend from run-to-run scatter. In Vicsek et al.'s (1995) model it is noise that carries a flock between disorder and order; these boids have no noise term, so this map has no knob that would show that transition.""",
+                """**Boids.** Order parameter across (separation × cohesion), 100 boids after 150 steps, one run per cell. No phase boundary shows here. The cells run from under 0.4 to over 0.9, scattered with no trend along either weight, and with one run per cell the map cannot tell a weak trend from run-to-run scatter. The scatter is wide: over twenty other seeds the lowest cell fell anywhere from 0.05 to 0.39. The flock is also sensitive to its start. Moving one bird by about a trillionth of a unit shifts the lowest cell of this map between 0.28 and 0.36, so the last digits here can differ from one computer to the next. In Vicsek et al.'s (1995) model it is noise that carries a flock between disorder and order; these boids have no noise term, so this map has no knob that would show that transition.""",
             ),
             (
                 "code",
@@ -1824,7 +1824,7 @@ for L, t in results:
             ),
             (
                 "md",
-                """At every size the exponent lands within 4 % of 187/91: 1.8 % low at 50, 1.4 % low at 100, 3.9 % low at 200 and 0.3 % high at 400. The error does not shrink steadily as the lattice grows, because only a handful of clusters reach the top of each window, so one set of trials scatters by a few percent from the next. The exponent belongs to the infinite lattice; these finite ones measure it to a few percent.
+                """At every size the exponent lands within 3 % of 187/91: 1.8 % low at 50, 1.6 % low at 100, 2.9 % low at 200 and 0.8 % high at 400. The error does not shrink steadily as the lattice grows, because only a handful of clusters reach the top of each window, so one set of trials scatters by a few percent from the next. The exponent belongs to the infinite lattice; these finite ones measure it to a few percent.
 
 **What the two results share.** In each, a number computed from one particular system does not depend on that system's details. Notebook 16 looks at the same idea from the renormalization-group side.""",
             ),
@@ -1960,6 +1960,7 @@ print(f"{len(sizes)} avalanches; {np.mean(sizes == 1):.0%} were a single topplin
 print(f"median {np.median(sizes):.0f} topplings, 9 in 10 below {np.percentile(sizes, 90):.0f}, largest {sizes.max():,}")
 
 edges = np.logspace(0, np.log10(sizes.max()), 14)
+edges[-1] = sizes.max()          # exactly, or rounding can leave the largest avalanche out
 hist, _ = np.histogram(sizes, bins=edges)
 centres = np.sqrt(edges[:-1] * edges[1:])
 keep = hist > 0
@@ -1996,6 +1997,7 @@ def avalanche_demo(n_grains=4000):
     sizes = sizes[sizes > 0]
     fig, ax = plt.subplots(figsize=(7.5, 4.2))
     bins = np.logspace(np.log10(max(sizes.min(), 1)), np.log10(sizes.max()), 16)
+    bins[-1] = sizes.max()                            # exactly, so the largest is counted
     hist, edges = np.histogram(sizes, bins=bins)
     centers = np.sqrt(edges[:-1] * edges[1:])
     ax.loglog(centers[hist > 0], hist[hist > 0], "o", color="C0", label="avalanches")
@@ -2971,7 +2973,7 @@ interact(newton_demo, degree=widgets.IntSlider(value=4, min=3, max=9));""",
                 "md",
                 """## Takeaways
 
-- **Deterministic does not mean predictable.** The pendulum's energy drifts by 5 × 10⁻⁸ in 30 seconds while its trajectory is unknowable past ten seconds; Newton's iteration is a textbook algorithm whose *basin boundaries* are chaotic.
+- **Deterministic does not mean predictable.** The pendulum's energy drifts by less than 2 × 10⁻⁷ in 30 seconds while its trajectory is unknowable past ten seconds; Newton's iteration is a textbook algorithm whose *basin boundaries* are chaotic.
 - **Verification and chaos coexist.** We validated the integrator on the invariant (energy) even though the trajectory itself is unpredictable.
 - **Everyday algorithms can be chaotic.** Root-finding runs inside every numerical library, and near these fractal boundaries a tiny change of starting point changes which root it finds.
 
@@ -4191,7 +4193,7 @@ for seed in range(12):
 per_round = np.array(per_round)
 down = per_round < 2.0
 falls = down.argmax(axis=1)                                      # first generation under 2 points a round
-climbs = np.array([f + np.argmin(d[f:]) for f, d in zip(falls, down)])   # first generation back at 2 or more
+climbs = np.array([-1 if d[f:].all() else f + np.argmin(d[f:]) for f, d in zip(falls, down)])   # first generation back at 2 or more
 
 again = []
 for c, d in zip(climbs, down):
@@ -4215,11 +4217,13 @@ ax.set_title("Round-robin, 12 random starting populations: all fall into defecti
             ),
             (
                 "md",
-                """Twelve random starting populations, 120 generations each. Every one of them falls into defection at its first or second generation, to between 1.00 and 1.52 points a round. Defection is not a dead end: all twelve climb out. Ten are out by generation 36. The two slowest, seeds 0 and 10, take 61 and 51 generations.
+                """Twelve random starting populations, 120 generations each. Every one of them falls into defection at its first or second generation, to between 1.00 and 1.52 points a round. All twelve climb out. Nine are out by generation 36. The three slowest, seeds 5, 10 and 0, take 41, 51 and 61 generations.
 
-Once out, a population mostly holds on to cooperation. Ten of the twelve spend from 68 to 97 of the 120 generations at 2.9 points a round or better, and the two slowest to recover manage 42 and 35. There is one relapse. Seed 9 was out by generation 3, fell back at generation 112, and is still down at 120.
+Once out, a population mostly holds on to cooperation. Nine of the twelve spend from 70 to 97 of the 120 generations at 2.9 points a round or better, and the three slowest to recover manage 44, 35 and 42. There are two relapses. Seed 5 fell back at generation 51 and recovered. Seed 9 was out by generation 3, fell back at generation 112, and is still down at 120.
 
-So in these twelve runs of 120 generations a pure round-robin does not drift into permanent defection, and it does not settle straight into cooperation either. Reciprocators have to find each other in a crowd of defectors, and that takes luck and time. In six of the twelve the most common genome at the end is Tit-for-Tat itself. Against the fixed pool the same algorithm never fell below its starting score.""",
+Twelve runs are a small sample. Of 400 starting populations, 385 fall into defection within the 120 generations. Of those, 293 are out by generation 36, 22 never get out in time, and 52 get out and relapse. Given 400 generations, those 22 all escape too.
+
+So a pure round-robin seldom stays in defection, and it does not settle straight into cooperation either. Reciprocators have to find each other in a crowd of defectors, and that takes luck and time. In six of the twelve the most common genome at the end is Tit-for-Tat itself. Against the fixed pool the same algorithm never fell below its starting score.""",
             ),
             (
                 "md",
@@ -4251,7 +4255,7 @@ interact(ga_demo,
                 "md",
                 """## Takeaways
 
-- **Selection optimizes *relative* fitness.** In the one-shot Prisoner's Dilemma defection wins because nothing beats it. Repeat the game and give strategies a memory and the ranking changes: reciprocators earn 3 a round among themselves and hold defectors to 1. Blind selection finds that without knowing what cooperation is. Getting there is the hard part. In the round-robin above every population first fell into defection, and in the well-mixed replicator dynamics cooperators never get out.
+- **Selection optimizes *relative* fitness.** In the one-shot Prisoner's Dilemma defection wins because nothing beats it. Repeat the game and give strategies a memory and the ranking changes: reciprocators earn 3 a round among themselves and hold defectors to 1. Blind selection finds that without knowing what cooperation is. Getting there is the hard part. In the round-robin above all twelve populations first fell into defection, and in the well-mixed replicator dynamics cooperators never get out.
 - **Landscapes decide adaptability.** With epistasis, hill-climbing finds *a* peak, rarely *the* peak. At K = 4, 4 % of 200 walks reach the global peak; at K = 15 none do, and the peaks they stop on get poorer as K grows. This is Kauffman's (1993) "complexity catastrophe".
 - **Three ingredients.** Every model in this lab uses interaction (04, 12), nonlinearity (02, 05), selection (here), or a mixture of them.
 

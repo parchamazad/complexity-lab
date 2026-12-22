@@ -10,6 +10,11 @@ the cells print now.
 Where a notebook's own cell is slow, the test repeats the computation on a
 smaller problem and pins the smaller numbers. The behaviour is guarded
 either way; only the suite's running time changes.
+
+Some models are chaotic in floating point (boids, the double pendulum). The
+last digit of a sine differs between processors, and such a run grows that
+into a different ending, so its numbers are tested as ranges that hold over
+many seeds and nudged starts, never as one run's digits.
 """
 
 import numpy as np
@@ -37,19 +42,22 @@ def test_02_lorenz_twins_part_near_t_22():
 def test_03_boids_spacing_settles_after_about_step_500():
     from complexity_lab.agents.boids import Boids
 
-    flock = Boids(n_boids=150, size=100, seed=7)          # the notebook's flock
-    spacing = []
-    for _ in range(600):
-        flock.step()
-        spacing.append(flock.mean_nearest_neighbour_distance())
-    spacing = np.array(spacing)
-    assert spacing[:100].mean() > 2.5                     # loose at first
-    # and flat at the end, at about 0.4 of the separation radius. It used to be pinned at
-    # 0.4: the library's separation had its sign inverted and pulled boids together. Then
-    # at 2.0, until cohesion stopped pulling seam-straddling neighbourhoods toward the
-    # middle of the box (2026-12-21): 1.62 since.
-    assert spacing[500:].mean() == pytest.approx(1.62, abs=0.1)
-    assert spacing[500:].std() < 0.1
+    late = []
+    for seed in (7, 8, 9):                                # 7 is the notebook's flock
+        flock = Boids(n_boids=150, size=100, seed=seed)
+        spacing = []
+        for _ in range(600):
+            flock.step()
+            spacing.append(flock.mean_nearest_neighbour_distance())
+        spacing = np.array(spacing)
+        assert spacing[:100].mean() > 3.5                 # loose at first
+        assert spacing[500:].std() < 0.2                  # and flat at the end
+        late.append(spacing[500:].mean())
+    # They settle a little under half the separation radius of 4: 1.82 on average over 100 seeds,
+    # from 1.45 to 2.13. One seed is no guide: moving one boid of seed 7 by a trillionth gives
+    # anything from 1.56 to 2.04, and GitHub's machines printed 1.86 where this one printed 1.62.
+    # (0.4 while the separation rule had its sign inverted.)
+    assert 1.3 < min(late) and max(late) < 2.3
 
 
 # --------------------------------------------------------------------- 04
@@ -130,9 +138,12 @@ def test_07_sandpile_sizes_are_broad_but_not_a_straight_line():
     assert np.mean(sizes == 1) == pytest.approx(0.49, abs=0.005)
     assert np.median(sizes) == 6 and np.round(np.percentile(sizes, 90)) == 592
     edges = np.logspace(0, np.log10(sizes.max()), 14)
+    edges[-1] = sizes.max()
     hist, _ = np.histogram(sizes, bins=edges)
+    assert hist.sum() == 1000                         # rounding used to leave the largest out
     centres = np.sqrt(edges[:-1] * edges[1:])
     keep = hist > 0
+    assert round(np.polyfit(np.log10(centres[keep]), np.log10(hist[keep]), 1)[0], 2) == -0.32
     r2 = np.corrcoef(np.log10(centres[keep]), np.log10(hist[keep]))[0, 1] ** 2
     assert r2 == pytest.approx(0.85, abs=0.01)        # a line, but not a good one
 
@@ -272,7 +283,7 @@ def test_06_the_four_maps_say_what_the_prose_says():
 
     boids = boids_order_sweep(np.arange(0.2, 2.81, 0.4), np.arange(0.1, 1.61, 0.3),
                               n_boids=100, steps=150, seed=2).round(2)
-    assert (boids.min(), boids.max()) == (0.36, 0.96)
+    assert boids.min() < 0.5 and boids.max() > 0.9                         # (0.36, 0.96) here, (0.35, 0.96) on GitHub
 
     betas = np.linspace(0.01, 0.12, 9)
     sir = sir_final_size_sweep(betas, np.array([2.0, 3.0, 4.0, 6.0, 9.0]), n=250, n_trials=4, seed=3)
@@ -288,14 +299,14 @@ def test_06_the_four_maps_say_what_the_prose_says():
     assert life[1:].max() <= 0.04                                          # B3, B4
 
 
-def test_06_tau_lands_within_four_percent_at_every_size():
+def test_06_tau_lands_within_three_percent_at_every_size():
     """Notebook 06: τ from clusters counted on a torus, the notebook's four lattices and windows."""
     from complexity_lab.criticality import TAU_2D, critical_cluster_exponent
 
     cases = [(50, 8, 150, 800), (100, 10, 600, 400), (200, 12, 2500, 250), (400, 15, 10_000, 50)]
     off = [round(100 * (critical_cluster_exponent(L, lo, hi, n, seed=10_000) / TAU_2D - 1), 1)
            for L, lo, hi, n in cases]
-    assert off == [-1.8, -1.4, -3.9, 0.3]
+    assert off == [-1.8, -1.6, -2.9, 0.8]
 
 
 def test_09_jones_s_rules_link_the_food_sites_on_the_notebook_s_seed():
@@ -340,13 +351,15 @@ def test_09_the_lab_s_first_rules_join_nothing_on_the_same_seed():
 # --------------------------------------------------------------------- 10
 
 
-def test_10_pendulum_energy_drift_is_five_parts_in_a_hundred_million():
+def test_10_pendulum_energy_drift_stays_under_two_parts_in_ten_million():
     from complexity_lab.chaos.double_pendulum import energy, integrate
 
     _, traj = integrate((1.8, 0.0, -1.9, 0.5), t_max=30, dt=0.001)
     total = energy(traj)
     assert total[0] == pytest.approx(7.754, abs=0.001)
-    assert abs(total[-1] - total[0]) == pytest.approx(5.26e-8, rel=0.05)   # not "1e-12"
+    # not "1e-12". 5.3e-8 at 30 s here; starts nudged in the last digits give 5.3e-8 to 6.5e-8,
+    # and up to 9.8e-8 on the way, so the notebook states a bound and not a figure.
+    assert 1e-9 < abs(total - total[0]).max() < 2e-7
 
 
 # --------------------------------------------------------------------- 12
@@ -465,10 +478,11 @@ def test_14_round_robin_falls_into_defection_then_climbs_out():
         down = per_round < 2.0
         fall = int(down.argmax())
         falls.append(fall)
-        climbs.append(fall + int(np.argmin(down[fall:])))
+        out = np.flatnonzero(~down[fall:])
+        climbs.append(fall + int(out[0]) if out.size else None)
         final.append(round(float(per_round[-1]), 2))
     assert all(f in (1, 2) for f in falls)               # every population falls at once
-    assert max(climbs) == 61 and sorted(climbs)[-2] == 51   # the two slowest escapes
+    assert None not in climbs and sorted(climbs)[-4:] == [36, 41, 51, 61]   # the slowest escapes
     assert final.count(1.04) == 1 and all(v >= 2.88 for v in final if v != 1.04)
 
 
@@ -687,3 +701,34 @@ def test_the_fire_tab_s_forest_settles_wherever_it_starts():
         forest = ForestFire((170, 170), p_growth=0.02, f_ignite=0.0003, initial_tree_density=start, seed=1)
         forest.run(1500)
         assert np.mean([forest.run(1) and forest.counts()[1] / 170**2 for _ in range(300)]) == pytest.approx(0.266, abs=0.01)
+
+
+@slow
+def test_14_most_populations_escape_defection_but_not_all_in_time():
+    """The 400 starting populations quoted under notebook 14's twelve. Fitness is read from the
+    32 x 32 table of matches, which gives the notebook's scores exactly."""
+    from complexity_lab.evolution import GeneticAlgorithm, ipd_match
+
+    genomes = ((np.arange(32)[:, None] >> np.arange(4, -1, -1)) & 1).astype(np.int8)
+    table = np.array([[ipd_match(a, b, rounds=60)[0] for b in genomes] for a in genomes])
+
+    def round_robin_fitness(pop):
+        i = pop.astype(int) @ (16, 8, 4, 2, 1)
+        scores = table[np.ix_(i, i)]
+        return scores.sum(axis=1) - scores.diagonal()
+
+    fell = early = stuck = stuck_400 = relapsed = 0
+    for seed in range(400):
+        ga = GeneticAlgorithm(5, round_robin_fitness, pop_size=30, mutation=0.02, seed=seed)
+        down = ga.run(400)[:, 1] / 29 / 60 < 2.0
+        if not down[:120].any():
+            continue
+        fell += 1
+        fall = int(down.argmax())
+        out = np.flatnonzero(~down[fall:])
+        climb = fall + int(out[0]) if out.size else 400
+        early += climb <= 36
+        stuck += climb >= 120
+        stuck_400 += climb >= 400
+        relapsed += climb < 120 and bool(down[climb:120].any())
+    assert (fell, early, stuck, stuck_400, relapsed) == (385, 293, 22, 0, 52)

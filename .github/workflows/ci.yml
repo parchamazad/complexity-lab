@@ -25,5 +25,9 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -e ".[dev,networks]"
+      - name: Show the processor        # chaotic models can end differently on another one
+        run: |
+          lscpu | grep 'Model name'
+          python -c "import numpy; numpy.show_runtime()"
       - name: Test
         run: pytest -q

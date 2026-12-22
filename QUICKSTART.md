@@ -51,7 +51,7 @@ instead: `python3 -m http.server -d web 8123` → http://localhost:8123.
   ```bash
   voila dashboards/complexity_dashboard.ipynb
   ```
-- **Tests**: `pytest` inside the activated venv (517 should pass, 38 slow tests skipped; about 5 minutes). The skipped ones move every dial in the notebooks to its extremes (`COMPLEXITY_LAB_SLOW=1 pytest tests/test_dials.py`, about five minutes) and grow 195 slime-mould colonies for 6,000-12,000 steps and six runs of the tube model (`COMPLEXITY_LAB_SLOW=1 pytest tests/test_physarum.py`, about 10 minutes more).
+- **Tests**: `pytest` inside the activated venv (522 should pass, 39 slow tests skipped; about 5 minutes). The skipped ones move every dial in the notebooks to its extremes (`COMPLEXITY_LAB_SLOW=1 pytest tests/test_dials.py`, about five minutes) and grow 195 slime-mould colonies for 6,000-12,000 steps and six runs of the tube model (`COMPLEXITY_LAB_SLOW=1 pytest tests/test_physarum.py`, about 10 minutes more).
 
 ## Troubleshooting
 

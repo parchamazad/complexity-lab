@@ -10,6 +10,8 @@ from __future__ import annotations
 
 import numpy as np
 
+from complexity_lab.utils import log_spaced
+
 
 def power_law_fit(x: np.ndarray, y: np.ndarray) -> tuple[float, float, float]:
     """Fit y = A·x^β on log axes; returns (A, β, r_squared).
@@ -25,7 +27,9 @@ def power_law_fit(x: np.ndarray, y: np.ndarray) -> tuple[float, float, float]:
     pred = β * lx + logA
     ss_res = float(((ly - pred) ** 2).sum())
     ss_tot = float(((ly - ly.mean()) ** 2).sum())
-    r2 = 1.0 - ss_res / ss_tot if ss_tot > 0 else float("nan")
+    # Compare the values themselves: the mean of equal logarithms can be off by a rounding error,
+    # which leaves a tiny ss_tot and a meaningless ratio.
+    r2 = 1.0 - ss_res / ss_tot if np.ptp(y) > 0 and ss_tot > 0 else float("nan")
     return float(10**logA), float(β), float(r2)
 
 
@@ -52,7 +56,7 @@ def ccdf_exponent(values: np.ndarray, lo: float, hi: float) -> tuple[float, floa
     values = np.asarray(values, dtype=float)
     if not 0 < lo < hi:
         raise ValueError("need 0 < lo < hi")
-    xs = np.logspace(np.log10(lo), np.log10(hi), 15)
+    xs = log_spaced(lo, hi, 15)
     surv = np.array([(values >= x).mean() for x in xs])
     ok = surv > 0
     if ok.sum() < 3 or np.unique(surv[ok]).size < 2:

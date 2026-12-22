@@ -427,9 +427,16 @@ class TestGamesScalingAndAutomata:
 
     def test_a_flat_line_has_no_r_squared(self):
         from complexity_lab.scaling.power_laws import ccdf_exponent, power_law_fit
-        assert np.isnan(power_law_fit([1, 2, 3], [5, 5, 5])[2])
+        for value in range(2, 40):                 # 6 gave -10.7 and 8 gave -49.7: the mean of equal logs is rounded
+            assert np.isnan(power_law_fit([1, 2, 3], [value] * 3)[2])
         with pytest.raises(ValueError):
             ccdf_exponent([100], 1, 10)
+
+    def test_the_survival_fit_reads_its_window_from_the_exact_ends(self):
+        """np.logspace turns 12 into 12.000000000000002, and P(X >= 12) then left out every 12."""
+        from complexity_lab.scaling.power_laws import ccdf_exponent
+        values = np.repeat([12, 40, 300, 2500, 9000], [50, 20, 10, 5, 2])
+        assert ccdf_exponent(values, 12, 2500) == pytest.approx(ccdf_exponent(values, 12 - 1e-6, 2500 - 1e-6), rel=1e-6)
 
     def test_yule_simon_needs_an_item(self):
         from complexity_lab.scaling.yule_simon import yule_simon
