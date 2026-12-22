@@ -3,8 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Complexity lab: twelve live simulations</title>
+<title>Complexity lab: twelve live simulations · Mahdi Parcham Azad</title>
 <meta name="description" content="Twelve complexity-science simulations that run in your browser: the Game of Life, flocking, sandpiles, wealth, epidemics, a black hole and more.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mahdi Parcham Azad">
+<meta property="og:url" content="https://parchamazad.com/complexity/">
+<meta property="og:title" content="Complexity lab: twelve live simulations · Mahdi Parcham Azad">
+<meta property="og:description" content="Twelve complexity-science simulations that run in your browser: the Game of Life, flocking, sandpiles, wealth, epidemics, a black hole and more.">
+<meta property="og:image" content="https://parchamazad.com/assets/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Mahdi Parcham Azad, board advisor in cosmetics and personal care">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://parchamazad.com/complexity/">
 <meta name="theme-color" content="#0c1424">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNTYgMjU2IiB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiI+PHRpdGxlPk1haGRpIFBhcmNoYW0gQXphZCBsb2dvPC90aXRsZT48cmVjdCB3aWR0aD0iMjU2IiBoZWlnaHQ9IjI1NiIgcng9IjUyIiBmaWxsPSIjMTQyMTNEIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTcuOSAxMS45KSBzY2FsZSgwLjg2KSI+PGcgZmlsbD0iI0ZCRjVFQSI+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzAuNCAxMjguNykgc2tld1koLTEzLjcpIiBkPSJNLTI4LjkgLTc1LjBIMjguOUExLjUgMS41IDAgMCAxIDMwLjQgLTczLjVWMzguNEExOC4yIDE4LjIgMCAwIDEgMTIuMiA1Ni42SC0xMi4yQTE4LjIgMTguMiAwIDAgMSAtMzAuNCAzOC40Vi03My41QTEuNSAxLjUgMCAwIDEgLTI4LjkgLTc1LjBaTS0xNy4zIDYwLjBIMTcuM0ExLjUgMS41IDAgMCAxIDE4LjggNjEuNVY3Mi41QTIuNSAyLjUgMCAwIDEgMTYuMyA3NS4wSC0xNi4zQTIuNSAyLjUgMCAwIDEgLTE4LjggNzIuNVY2MS41QTEuNSAxLjUgMCAwIDEgLTE3LjMgNjAuMFoiLz48cGF0aCBmaWxsPSIjRjI1QzJBIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTkuNiAxMDYuNykgc2tld1koNi4yKSIgZD0iTTAuMCAtNzUuMEgwLjBBMTMuNSAxMy41IDAgMCAxIDEzLjUgLTYxLjVWLTE3LjdBMS4wIDEuMCAwIDAgMSAxMi41IC0xNi43SC0xMi41QTEuMCAxLjAgMCAwIDEgLTEzLjUgLTE3LjdWLTYxLjVBMTMuNSAxMy41IDAgMCAxIDAuMCAtNzUuMFpNLTEyLjUgLTEzLjNIMTIuNUExLjAgMS4wIDAgMCAxIDEzLjUgLTEyLjNWNjEuNUExMy41IDEzLjUgMCAwIDEgMC4wIDc1LjBIMC4wQTEzLjUgMTMuNSAwIDAgMSAtMTMuNSA2MS41Vi0xMi4zQTEuMCAxLjAgMCAwIDEgLTEyLjUgLTEzLjNaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTc3LjIgMTM4LjUpIHNrZXdZKDE0LjMpIiBkPSJNLTE1LjQgLTc1LjBIMTUuNEEyLjUgMi41IDAgMCAxIDE3LjkgLTcyLjVWLTU4LjVBMS41IDEuNSAwIDAgMSAxNi40IC01Ny4wSC0xNi40QTEuNSAxLjUgMCAwIDEgLTE3LjkgLTU4LjVWLTcyLjVBMi41IDIuNSAwIDAgMSAtMTUuNCAtNzUuMFpNLTE1LjUgLTUzLjZIMTUuNUEyMy4zIDIzLjMgMCAwIDEgMzguOCAtMzAuM1Y3Mi41QTIuNSAyLjUgMCAwIDEgMzYuMyA3NS4wSC0zNi4zQTIuNSAyLjUgMCAwIDEgLTM4LjggNzIuNVYtMzAuM0EyMy4zIDIzLjMgMCAwIDEgLTE1LjUgLTUzLjZaIi8+PC9nPjwvZz48L3N2Zz4K">
@@ -128,6 +138,8 @@
     footer { font-size: 14px; padding: 0 12px; }
     footer button, footer a { min-height: 44px; }
     footer .wide { display: none; }
+    footer .by { padding-bottom: 8px; line-height: 1.4; }
+    footer .by a { display: inline; min-height: 0; }
     dialog { padding: 20px; }
   }
   @media (max-width: 360px) { header { column-gap: 6px; } header h1 { font-size: 14px; } .headbtn { padding: 0 7px; } }
@@ -156,6 +168,7 @@
 <footer>
   <button id="aboutBtn" onclick="document.getElementById('about').showModal()">About this project</button>
   <span><span class="wide">This is the web app. There are also eighteen notebooks and the Python code. </span><a href="https://github.com/parchamazad/complexity-lab">Full project on GitHub</a></span>
+  <span class="by">Hobby research by <a href="https://parchamazad.com/">Mahdi Parcham Azad</a>, board advisor in cosmetics and personal care.</span>
 </footer>
 <dialog id="about" aria-labelledby="aboutTitle" closedby="any">
   <h2 id="aboutTitle" tabindex="-1" autofocus>About this project</h2>
@@ -385,7 +398,7 @@ function axisNames(ctx, x, y, { pad, pw, ph }) {
 }
 SIMS.life = {
   title: "Life",
-  hint: "paint cells with the mouse · B3/S23 on a torus",
+  hint: "drag to paint cells · B3/S23 on a torus",
   pointer: "click",
   controls: [
     { type: "note", text: "Conway's Game of Life. Click/drag to paint; the grid wraps around." },
